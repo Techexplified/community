@@ -1,9 +1,10 @@
 import "./App.css";
+import Community from "./Community";
 
 function App() {
   return (
     <>
-      <h1>Coming Soon</h1>
+      <Community/>
     </>
   );
 }
